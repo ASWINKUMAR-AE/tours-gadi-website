@@ -35,7 +35,7 @@
   <rect x="44" y="42" width="24" height="24" rx="7" fill="#F6B51E"/>
   <path d="M56 46.8a6.4 6.4 0 0 0-1.6 12.6l3.1 2.4.4-2.6A6.4 6.4 0 0 0 56 46.8Z" fill="#14161B"/>
   <circle cx="56" cy="53.2" r="2.3" fill="#F6B51E"/>
-  <text x="78" y="51" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">CAP NOW (OPC) PRIVATE LIMITED</text>
+  <text x="78" y="51" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">CAB NOW (OPC) PRIVATE LIMITED</text>
   <text x="78" y="65" fill="#A0A5B1" font-family="Inter, system-ui, sans-serif" font-size="10">Digital Mobility Infrastructure</text>
 
   <!-- Bottom Card -->

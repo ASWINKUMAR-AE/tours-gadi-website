@@ -1,5 +1,5 @@
 /**
- * CAP NOW (OPC) PRIVATE LIMITED — TourGadi Corporate Website Scripts
+ * CAB NOW (OPC) PRIVATE LIMITED — TourGadi Corporate Website Scripts
  * Vanilla JavaScript (no external framework dependencies)
  */
 
@@ -182,7 +182,7 @@
       points: [
         'Better fleet utilization across sedans, SUVs, and group vehicles',
         'Organized trip allocation across local and outstation demand',
-        'Structured partner onboarding under CAP NOW standards'
+        'Structured partner onboarding under CAB NOW standards'
       ]
     },
     partners: {

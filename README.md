@@ -1,6 +1,6 @@
 # TourGadi — Corporate Website
 
-Official static corporate website for **CAP NOW (OPC) PRIVATE LIMITED**, showcasing its digital travel platform, **TourGadi**.
+Official static corporate website for **CAB NOW (OPC) PRIVATE LIMITED**, showcasing its digital travel platform, **TourGadi**.
 
 ## Technology Stack
 
