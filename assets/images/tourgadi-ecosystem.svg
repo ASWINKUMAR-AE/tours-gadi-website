@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none">
+  <rect width="560" height="360" rx="24" fill="#F8F5EE"/>
+  <rect x="0.5" y="0.5" width="559" height="359" rx="23.5" stroke="#14161B" stroke-opacity="0.08"/>
+  <!-- Subtle Grid -->
+  <g stroke="#14161B" stroke-opacity="0.05" stroke-width="1">
+    <line x1="70" y1="0" x2="70" y2="360"/>
+    <line x1="140" y1="0" x2="140" y2="360"/>
+    <line x1="210" y1="0" x2="210" y2="360"/>
+    <line x1="280" y1="0" x2="280" y2="360"/>
+    <line x1="350" y1="0" x2="350" y2="360"/>
+    <line x1="420" y1="0" x2="420" y2="360"/>
+    <line x1="490" y1="0" x2="490" y2="360"/>
+    <line x1="0" y1="72" x2="560" y2="72"/>
+    <line x1="0" y1="144" x2="560" y2="144"/>
+    <line x1="0" y1="216" x2="560" y2="216"/>
+    <line x1="0" y1="288" x2="560" y2="288"/>
+  </g>
+  <!-- Connecting Orbital Routes -->
+  <path d="M135 100 C 200 100, 215 160, 280 180" stroke="#F6B51E" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <path d="M425 100 C 360 100, 345 160, 280 180" stroke="#14161B" stroke-opacity="0.3" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <path d="M135 260 C 200 260, 215 200, 280 180" stroke="#14161B" stroke-opacity="0.3" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <path d="M425 260 C 360 260, 345 200, 280 180" stroke="#F6B51E" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+
+  <!-- Center Hub: TourGadi -->
+  <circle cx="280" cy="180" r="56" fill="#FDEFC8" fill-opacity="0.65"/>
+  <circle cx="280" cy="180" r="42" fill="#14161B"/>
+  <rect x="262" y="156" width="36" height="36" rx="10" fill="#F6B51E"/>
+  <path d="M280 163.5a9.2 9.2 0 0 0-2.3 18.12l4.5 3.45.57-3.74a9.2 9.2 0 0 0-2.77-17.83Z" fill="#14161B"/>
+  <circle cx="280" cy="172.5" r="3.2" fill="#F6B51E"/>
+  <text x="280" y="206" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">TourGadi</text>
+
+  <!-- Node 1: Customers -->
+  <rect x="44" y="64" width="144" height="68" rx="16" fill="#FFFFFF" stroke="#14161B" stroke-opacity="0.08"/>
+  <circle cx="76" cy="98" r="16" fill="#FDEFC8"/>
+  <circle cx="76" cy="94" r="4.5" fill="#14161B"/>
+  <path d="M68 106c0-3.5 3.6-5.5 8-5.5s8 2 8 5.5" stroke="#14161B" stroke-width="2" stroke-linecap="round"/>
+  <text x="102" y="94" fill="#14161B" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Customers</text>
+  <text x="102" y="111" fill="#6B6F77" font-family="Inter, system-ui, sans-serif" font-size="11">Trip Discovery</text>
+
+  <!-- Node 2: Drivers -->
+  <rect x="372" y="64" width="144" height="68" rx="16" fill="#FFFFFF" stroke="#14161B" stroke-opacity="0.08"/>
+  <circle cx="404" cy="98" r="16" fill="#EFE8DC"/>
+  <circle cx="404" cy="98" r="7" stroke="#14161B" stroke-width="2"/>
+  <circle cx="404" cy="98" r="2.2" fill="#14161B"/>
+  <line x1="397" y1="98" x2="411" y2="98" stroke="#14161B" stroke-width="1.5"/>
+  <line x1="404" y1="98" x2="404" y2="105" stroke="#14161B" stroke-width="1.5"/>
+  <text x="430" y="94" fill="#14161B" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Drivers</text>
+  <text x="430" y="111" fill="#6B6F77" font-family="Inter, system-ui, sans-serif" font-size="11">Direct Dispatch</text>
+
+  <!-- Node 3: Vehicle Owners -->
+  <rect x="44" y="228" width="144" height="68" rx="16" fill="#FFFFFF" stroke="#14161B" stroke-opacity="0.08"/>
+  <circle cx="76" cy="262" r="16" fill="#EFE8DC"/>
+  <rect x="65" y="256" width="22" height="11" rx="4" fill="#14161B"/>
+  <circle cx="70" cy="268" r="2.5" fill="#F6B51E"/>
+  <circle cx="82" cy="268" r="2.5" fill="#F6B51E"/>
+  <text x="102" y="258" fill="#14161B" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Owners</text>
+  <text x="102" y="275" fill="#6B6F77" font-family="Inter, system-ui, sans-serif" font-size="11">Fleet Utilization</text>
+
+  <!-- Node 4: Travel Partners -->
+  <rect x="372" y="228" width="144" height="68" rx="16" fill="#FFFFFF" stroke="#14161B" stroke-opacity="0.08"/>
+  <circle cx="404" cy="262" r="16" fill="#FDEFC8"/>
+  <path d="M398 262h12M404 256v12" stroke="#14161B" stroke-width="2" stroke-linecap="round"/>
+  <text x="430" y="258" fill="#14161B" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Partners</text>
+  <text x="430" y="275" fill="#6B6F77" font-family="Inter, system-ui, sans-serif" font-size="11">Regional Network</text>
+</svg>

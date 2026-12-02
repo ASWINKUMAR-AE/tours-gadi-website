@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAP NOW (OPC) PRIVATE LIMITED | TourGadi – Digital Travel Platform</title>
+  <meta name="description" content="CAP NOW (OPC) PRIVATE LIMITED presents TourGadi, a digital travel platform connecting customers, drivers, vehicle owners, and travel partners for reliable cab and trip experiences.">
+  <link rel="icon" type="image/jpeg" href="assets/images/tourgadi-logo.jpg">
+
+  <!-- Google Fonts: Inter Tight & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ==================== 1. NAVBAR ==================== -->
+  <header id="mainNav" class="tg-nav">
+    <div class="tg-nav-shell">
+      <nav aria-label="Main navigation" class="tg-nav-bar">
+        <a href="#home" class="tg-brand tg-focus">
+          <img src="assets/images/tourgadi-logo.jpg" alt="TourGadi Logo" width="44" height="44" class="tg-logo-img">
+          <span>
+            TourGadi
+            <span class="tg-brand-sub">by CAP NOW</span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="tg-nav-links d-none d-lg-flex">
+          <li>
+            <a href="#home" class="tg-nav-link tg-focus active" data-section="home">
+              <span class="tg-nav-dot" aria-hidden="true"></span>Home
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="tg-nav-link tg-focus" data-section="about">
+              <span class="tg-nav-dot" aria-hidden="true"></span>About
+            </a>
+          </li>
+          <li>
+            <a href="#services" class="tg-nav-link tg-focus" data-section="services">
+              <span class="tg-nav-dot" aria-hidden="true"></span>Services
+            </a>
+          </li>
+          <li>
+            <a href="#tourgadi" class="tg-nav-link tg-focus" data-section="tourgadi">
+              <span class="tg-nav-dot" aria-hidden="true"></span>TourGadi
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="tg-nav-link tg-focus" data-section="contact">
+              <span class="tg-nav-dot" aria-hidden="true"></span>Contact
+            </a>
+          </li>
+        </ul>
+
+        <!-- Action & Mobile Toggler -->
+        <div class="d-flex align-items-center gap-2">
+          <a href="#tourgadi" class="tg-cta tg-cta-sm tg-focus d-none d-sm-inline-flex">
+            <span aria-hidden="true" class="tg-cta-fill"></span>
+            <span class="tg-cta-labels">
+              <span class="tg-cta-label tg-cta-label-rest">Explore TourGadi</span>
+              <span aria-hidden="true" class="tg-cta-label tg-cta-label-hover">View Platform</span>
+            </span>
+            <span aria-hidden="true" class="tg-cta-tile">
+              <i class="bi bi-arrow-up-right tg-cta-arrow"></i>
+            </span>
+          </a>
+
+          <button id="mobileToggleBtn" type="button" class="tg-mobile-toggler tg-focus d-lg-none" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+            <i class="bi bi-list fs-5"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobileDrawer" class="tg-mobile-drawer d-none d-lg-none">
+        <ul class="list-unstyled mb-2">
+          <li><a href="#home" class="tg-nav-link tg-focus active" data-section="home"><span class="tg-nav-dot"></span>Home</a></li>
+          <li><a href="#about" class="tg-nav-link tg-focus" data-section="about"><span class="tg-nav-dot"></span>About</a></li>
+          <li><a href="#services" class="tg-nav-link tg-focus" data-section="services"><span class="tg-nav-dot"></span>Services</a></li>
+          <li><a href="#tourgadi" class="tg-nav-link tg-focus" data-section="tourgadi"><span class="tg-nav-dot"></span>TourGadi</a></li>
+          <li><a href="#contact" class="tg-nav-link tg-focus" data-section="contact"><span class="tg-nav-dot"></span>Contact</a></li>
+        </ul>
+        <div class="pt-2 border-top">
+          <a href="#tourgadi" class="tg-cta tg-cta-sm w-100 justify-content-between">
+            <span aria-hidden="true" class="tg-cta-fill"></span>
+            <span class="tg-cta-labels">
+              <span class="tg-cta-label tg-cta-label-rest">Explore TourGadi</span>
+              <span aria-hidden="true" class="tg-cta-label tg-cta-label-hover">View Platform</span>
+            </span>
+            <span aria-hidden="true" class="tg-cta-tile">
+              <i class="bi bi-arrow-up-right tg-cta-arrow"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="home" class="tg-hero-panel">
+      <!-- Architectural Paper City Background (21st.dev inspired) -->
+      <div class="tg-city-canvas" aria-hidden="true">
+        <svg width="100%" height="100%" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" fill="none">
+          <!-- Soft river curve -->
+          <path d="M 520 840 C 720 610, 860 540, 1060 400 S 1340 100, 1480 20" stroke="#DCE5E9" stroke-width="44" stroke-linecap="round"/>
+
+          <!-- Tilted city street grid -->
+          <g transform="translate(760 440) rotate(-12)">
+            <!-- Paper blocks -->
+            <g fill="#EFE8DC">
+              <rect x="-220" y="-220" width="84" height="84" rx="4" opacity="0.7"/>
+              <rect x="-120" y="-220" width="84" height="84" rx="4" opacity="0.5"/>
+              <rect x="-20" y="-220" width="84" height="84" rx="4" opacity="0.85"/>
+              <rect x="80" y="-220" width="84" height="84" rx="4" opacity="0.6"/>
+              <rect x="180" y="-220" width="84" height="84" rx="4" opacity="0.75"/>
+              <rect x="280" y="-220" width="84" height="84" rx="4" opacity="0.55"/>
+
+              <rect x="-120" y="-120" width="84" height="84" rx="4" opacity="0.8"/>
+              <rect x="80" y="-120" width="84" height="84" rx="4" opacity="0.7"/>
+              <rect x="180" y="-120" width="84" height="84" rx="4" opacity="0.9"/>
+              <rect x="380" y="-120" width="84" height="84" rx="4" opacity="0.65"/>
+
+              <rect x="-20" y="-20" width="84" height="84" rx="4" opacity="0.65"/>
+              <rect x="180" y="-20" width="84" height="84" rx="4" opacity="0.8"/>
+              <rect x="280" y="-20" width="84" height="84" rx="4" opacity="0.6"/>
+
+              <rect x="-120" y="80" width="84" height="84" rx="4" opacity="0.7"/>
+              <rect x="80" y="80" width="84" height="84" rx="4" opacity="0.85"/>
+              <rect x="280" y="80" width="84" height="84" rx="4" opacity="0.75"/>
+              <rect x="380" y="80" width="84" height="84" rx="4" opacity="0.6"/>
+
+              <rect x="-20" y="180" width="84" height="84" rx="4" opacity="0.65"/>
+              <rect x="180" y="180" width="84" height="84" rx="4" opacity="0.8"/>
+            </g>
+
+            <!-- Paper parks -->
+            <g fill="#E1E6D3">
+              <rect x="-20" y="-120" width="84" height="84" rx="6"/>
+              <rect x="280" y="-120" width="84" height="84" rx="6"/>
+              <rect x="80" y="180" width="84" height="84" rx="6"/>
+            </g>
+
+            <!-- Grid streets -->
+            <g stroke="#14161B" stroke-opacity="0.065" stroke-width="1">
+              <line x1="-600" y1="-228" x2="700" y2="-228"/>
+              <line x1="-600" y1="-128" x2="700" y2="-128"/>
+              <line x1="-600" y1="-28" x2="700" y2="-28"/>
+              <line x1="-600" y1="72" x2="700" y2="72"/>
+              <line x1="-600" y1="172" x2="700" y2="172"/>
+              <line x1="-600" y1="272" x2="700" y2="272"/>
+
+              <line x1="-228" y1="-500" x2="-228" y2="500"/>
+              <line x1="-128" y1="-500" x2="-128" y2="500"/>
+              <line x1="-28" y1="-500" x2="-28" y2="500"/>
+              <line x1="72" y1="-500" x2="72" y2="500"/>
+              <line x1="172" y1="-500" x2="172" y2="500"/>
+              <line x1="272" y1="-500" x2="272" y2="500"/>
+              <line x1="372" y1="-500" x2="372" y2="500"/>
+            </g>
+
+            <!-- Wide white avenues -->
+            <g stroke="#FFFFFF" stroke-width="11">
+              <line x1="-600" y1="-28" x2="700" y2="-28"/>
+              <line x1="-600" y1="172" x2="700" y2="172"/>
+              <line x1="-28" y1="-500" x2="-28" y2="500"/>
+              <line x1="272" y1="-500" x2="272" y2="500"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container tg-hero-content">
+        <div class="row align-items-center g-5">
+          <!-- Hero Copy Column -->
+          <div class="col-lg-7">
+            <div class="tg-badge-pill">
+              <span class="tg-badge-tag">
+                <span class="tg-live-dot" aria-hidden="true"></span>
+                CAP NOW
+              </span>
+              <span>Digital Mobility by CAP NOW (OPC) PRIVATE LIMITED</span>
+            </div>
+
+            <h1 class="tg-hero-title">
+              Smart travel,
+              <span id="heroPhrase" class="tg-phrase-wrap">
+                <span class="tg-phrase-word">built for reliability.</span>
+              </span>
+            </h1>
+
+            <p class="tg-hero-lede">
+              <strong>CAP NOW (OPC) PRIVATE LIMITED</strong> is building modern road-travel infrastructure through
+              <strong>TourGadi</strong>—a unified digital travel platform connecting customers, drivers, vehicle owners,
+              and travel partners for simple, convenient, and dependable cab and trip experiences.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-3 mt-4 pt-1">
+              <a href="#tourgadi" class="tg-cta tg-focus">
+                <span aria-hidden="true" class="tg-cta-fill"></span>
+                <span class="tg-cta-labels">
+                  <span class="tg-cta-label tg-cta-label-rest">Discover TourGadi</span>
+                  <span aria-hidden="true" class="tg-cta-label tg-cta-label-hover">Explore Ecosystem</span>
+                </span>
+                <span aria-hidden="true" class="tg-cta-tile">
+                  <i class="bi bi-arrow-up-right tg-cta-arrow"></i>
+                </span>
+              </a>
+
+              <a href="#services" class="tg-ghost tg-focus">
+                <i class="bi bi-car-front-fill" aria-hidden="true"></i>
+                <span>Our Services</span>
+              </a>
+            </div>
+
+            <div class="tg-hero-pillars">
+              <span><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Local &amp; Outstation</span>
+              <span><i class="bi bi-truck-front-fill" aria-hidden="true"></i> Full-Vehicle Travel</span>
+              <span><i class="bi bi-diagram-3-fill" aria-hidden="true"></i> Travel Partner Network</span>
+            </div>
+          </div>
+
+          <!-- Interactive Phone Lens Preview (21st.dev inspired visual showcase) -->
+          <div class="col-lg-5">
+            <div class="tg-phone-stage">
+              <div class="tg-phone-glow" aria-hidden="true"></div>
+              <div class="tg-phone" aria-label="TourGadi platform interface preview">
+                <div class="tg-bezel">
+                  <div class="tg-screen">
+                    <!-- App Map SVG -->
+                    <svg class="tg-screen-map" viewBox="0 0 280 580" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+                      <rect width="280" height="580" fill="#ECE6DA"/>
+                      <path d="M 20 350 C 90 300, 170 290, 270 210" stroke="#C3D9E4" stroke-width="24" stroke-linecap="round"/>
+                      <rect x="165" y="135" width="76" height="48" rx="6" fill="#D7E4C4"/>
+                      <rect x="25" y="210" width="64" height="52" rx="6" fill="#D7E4C4"/>
+                      <!-- Roads -->
+                      <g stroke="#FFFFFF" stroke-width="8">
+                        <line x1="0" y1="150" x2="280" y2="150"/>
+                        <line x1="0" y1="220" x2="280" y2="220"/>
+                        <line x1="0" y1="290" x2="280" y2="290"/>
+                        <line x1="65" y1="90" x2="65" y2="390"/>
+                        <line x1="145" y1="90" x2="145" y2="390"/>
+                        <line x1="225" y1="90" x2="225" y2="390"/>
+                      </g>
+                      <!-- Active Route Highlight -->
+                      <path id="previewRoutePath" d="M 42 150 L 128 150 L 128 96 L 210 96" transform="translate(0, 70)" stroke="#F6B51E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                      <!-- Destination Dot -->
+                      <circle cx="215" cy="166" r="6" fill="#14161B"/>
+                    </svg>
+
+                    <div class="tg-screen-top-fade"></div>
+                    <div class="tg-dynamic-island" aria-hidden="true"></div>
+
+                    <!-- Status Bar & Search Preview -->
+                    <div>
+                      <div class="tg-status-bar">
+                        <span>TourGadi</span>
+                        <span class="d-flex align-items-center gap-1">
+                          <i class="bi bi-reception-4"></i>
+                          <i class="bi bi-wifi"></i>
+                          <i class="bi bi-battery-full"></i>
+                        </span>
+                      </div>
+
+                      <div class="tg-screen-header">
+                        <div class="d-flex align-items-center justify-content-between px-1">
+                          <span class="tg-app-chip">
+                            <img src="assets/images/tourgadi-logo.jpg" alt="" width="22" height="22" class="rounded-2 object-fit-cover">
+                            TourGadi
+                          </span>
+                          <span class="badge rounded-pill text-bg-dark fw-semibold" style="font-size: 9.5px;">Platform Preview</span>
+                        </div>
+
+                        <div class="tg-search-card">
+                          <div class="tg-search-row">
+                            <i class="bi bi-geo-alt-fill text-warning"></i>
+                            <div class="text-truncate">
+                              <div class="text-secondary" style="font-size: 9px; line-height: 1.1;">Trip Origin</div>
+                              <div class="fw-semibold" style="font-size: 11.5px;">City Pickup Point</div>
+                            </div>
+                          </div>
+                          <div class="tg-search-row">
+                            <i class="bi bi-flag-fill text-dark"></i>
+                            <div class="text-truncate">
+                              <div class="text-secondary" style="font-size: 9px; line-height: 1.1;">Route Mode</div>
+                              <div id="previewTripTitle" class="fw-semibold" style="font-size: 11.5px;">City Cab Mobility</div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Center Map Pin -->
+                    <div class="tg-pin-badge">
+                      <span id="previewPinLabel" class="tg-pin-pill">Local Cab</span>
+                      <span class="tg-pin-head"></span>
+                      <span class="tg-pin-stem"></span>
+                    </div>
+
+                    <!-- Bottom Sheet Preview -->
+                    <div class="tg-screen-sheet">
+                      <div class="tg-sheet-handle"></div>
+                      <div class="d-flex justify-content-between align-items-baseline mb-2">
+                        <span class="fw-bold" style="font-size: 12.5px;">Trip Categories</span>
+                        <span class="text-secondary" style="font-size: 10px;">Tap to preview</span>
+                      </div>
+                      <p id="previewTripSub" class="text-secondary mb-2" style="font-size: 10.5px;">On-demand point-to-point urban rides</p>
+
+                      <div class="row g-1">
+                        <div class="col-4">
+                          <button type="button" class="tg-ride-option tg-focus is-active" data-ride="cab" aria-pressed="true">
+                            <i class="bi bi-car-front fs-6"></i>
+                            <span class="fw-semibold mt-1" style="font-size: 10.5px;">Local Cab</span>
+                          </button>
+                        </div>
+                        <div class="col-4">
+                          <button type="button" class="tg-ride-option tg-focus" data-ride="outstation" aria-pressed="false">
+                            <i class="bi bi-signpost-split fs-6"></i>
+                            <span class="fw-semibold mt-1" style="font-size: 10.5px;">Outstation</span>
+                          </button>
+                        </div>
+                        <div class="col-4">
+                          <button type="button" class="tg-ride-option tg-focus" data-ride="full" aria-pressed="false">
+                            <i class="bi bi-bus-front fs-6"></i>
+                            <span class="fw-semibold mt-1" style="font-size: 10.5px;">Full Vehicle</span>
+                          </button>
+                        </div>
+                      </div>
+
+                      <a href="#how-it-works" class="tg-sheet-cta tg-focus">
+                        <span>See How It Works</span>
+                        <i class="bi bi-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. ABOUT US ==================== -->
+    <section id="about" class="tg-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 tg-reveal">
+            <img src="assets/images/corporate-mobility.svg" alt="CAP NOW (OPC) PRIVATE LIMITED Digital Mobility Infrastructure" class="img-fluid w-100 rounded-4 shadow-sm">
+          </div>
+
+          <div class="col-lg-6 tg-reveal">
+            <span class="tg-eyebrow">
+              <i class="bi bi-building" aria-hidden="true"></i>
+              About Us
+            </span>
+            <h2 class="tg-section-title">CAP NOW (OPC) PRIVATE LIMITED</h2>
+            <p class="tg-section-lead mb-4">
+              CAP NOW (OPC) PRIVATE LIMITED is a technology-driven mobility company dedicated to simplifying everyday
+              commuting and intercity road travel. Through our flagship digital platform, <strong>TourGadi</strong>, we
+              focus on structured coordination between passengers, independent drivers, vehicle owners, and regional
+              travel partners.
+            </p>
+            <p class="text-secondary mb-4">
+              Built with an emphasis on clarity, dependability, and straightforward usability, our organization works to
+              bridge traditional road-transport networks with modern digital accessibility—without unnecessary complexity.
+            </p>
+
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="p-3 rounded-4 bg-white border">
+                  <div class="small text-secondary fw-medium">Corporate Entity</div>
+                  <div class="fw-semibold mt-1">CAP NOW (OPC) PRIVATE LIMITED</div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-3 rounded-4 bg-white border">
+                  <div class="small text-secondary fw-medium">Corporate Identification (CIN)</div>
+                  <div class="fw-semibold mt-1"><span class="tg-placeholder-chip">[CIN Placeholder]</span></div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-3 rounded-4 bg-white border">
+                  <div class="small text-secondary fw-medium">Flagship Platform</div>
+                  <div class="fw-semibold mt-1">TourGadi Digital Travel Platform</div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-3 rounded-4 bg-white border">
+                  <div class="small text-secondary fw-medium">Registered Jurisdiction</div>
+                  <div class="fw-semibold mt-1"><span class="tg-placeholder-chip">[City, State, India]</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. TOURGADI ECOSYSTEM ==================== -->
+    <section id="tourgadi" class="tg-section tg-section-surface">
+      <div class="container">
+        <div class="row justify-content-between align-items-end g-4 mb-5 tg-reveal">
+          <div class="col-lg-7">
+            <span class="tg-eyebrow">
+              <i class="bi bi-compass" aria-hidden="true"></i>
+              Product Overview
+            </span>
+            <h2 class="tg-section-title">TourGadi Digital Travel Ecosystem</h2>
+            <p class="tg-section-lead mb-0">
+              TourGadi brings four essential participants of road travel together onto one coordinated digital platform,
+              creating clear communication and reliable trip execution for everyone involved.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="#services" class="tg-ghost tg-focus">
+              <span>Explore Our Services</span>
+              <i class="bi bi-arrow-down-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row align-items-center g-4 g-lg-5">
+          <!-- Interactive Stakeholder Tabs -->
+          <div class="col-lg-5 tg-reveal">
+            <div class="d-flex flex-column gap-3" role="tablist" aria-label="TourGadi Ecosystem Participants">
+              <button type="button" class="tg-eco-tab tg-focus active" data-eco="customers" role="tab" aria-selected="true">
+                <span class="tg-eco-badge"><i class="bi bi-person-check"></i></span>
+                <span>
+                  <strong class="d-block fs-6">Customers</strong>
+                  <span class="small text-secondary">Simple trip selection for local &amp; outstation journeys</span>
+                </span>
+              </button>
+
+              <button type="button" class="tg-eco-tab tg-focus" data-eco="drivers" role="tab" aria-selected="false">
+                <span class="tg-eco-badge"><i class="bi bi-person-badge"></i></span>
+                <span>
+                  <strong class="d-block fs-6">Drivers</strong>
+                  <span class="small text-secondary">Structured trip requests and clear route coordination</span>
+                </span>
+              </button>
+
+              <button type="button" class="tg-eco-tab tg-focus" data-eco="owners" role="tab" aria-selected="false">
+                <span class="tg-eco-badge"><i class="bi bi-car-front-fill"></i></span>
+                <span>
+                  <strong class="d-block fs-6">Vehicle Owners</strong>
+                  <span class="small text-secondary">Productive fleet engagement across multiple trip modes</span>
+                </span>
+              </button>
+
+              <button type="button" class="tg-eco-tab tg-focus" data-eco="partners" role="tab" aria-selected="false">
+                <span class="tg-eco-badge"><i class="bi bi-buildings"></i></span>
+                <span>
+                  <strong class="d-block fs-6">Travel Partners</strong>
+                  <span class="small text-secondary">Regional agency connectivity and network collaboration</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Stakeholder Details + Ecosystem Diagram -->
+          <div class="col-lg-7 tg-reveal">
+            <div class="tg-card p-4 p-md-5">
+              <div class="mb-4">
+                <img src="assets/images/tourgadi-ecosystem.svg" alt="TourGadi Ecosystem connecting Customers, Drivers, Vehicle Owners, and Travel Partners" class="img-fluid w-100 rounded-4">
+              </div>
+
+              <h3 id="ecoPanelTitle" class="h4 fw-bold mb-2">For Customers &amp; Travellers</h3>
+              <p id="ecoPanelDesc" class="text-secondary mb-3">
+                TourGadi provides travellers with clear trip discovery across city rides, outstation routes, and
+                full-vehicle options through an intuitive digital interface.
+              </p>
+              <ul id="ecoPanelPoints" class="list-unstyled mb-0">
+                <li class="d-flex align-items-start gap-2 mb-2">
+                  <i class="bi bi-check-circle-fill text-warning mt-1"></i>
+                  <span>Simple trip selection for local and intercity routes</span>
+                </li>
+                <li class="d-flex align-items-start gap-2 mb-2">
+                  <i class="bi bi-check-circle-fill text-warning mt-1"></i>
+                  <span>Transparent vehicle category visibility before confirming</span>
+                </li>
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill text-warning mt-1"></i>
+                  <span>Structured trip coordination from pickup to destination</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. OUR SERVICES ==================== -->
+    <section id="services" class="tg-section">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 tg-reveal" style="max-width: 42rem;">
+          <span class="tg-eyebrow">
+            <i class="bi bi-grid-1x2" aria-hidden="true"></i>
+            Our Services
+          </span>
+          <h2 class="tg-section-title">Mobility Solutions Built for Every Journey</h2>
+          <p class="tg-section-lead mx-auto mb-0">
+            From quick intra-city commutes to dedicated full-vehicle charters and partner fleet connectivity, TourGadi
+            organizes road travel into clear, dependable service categories.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Service 1 -->
+          <div class="col-md-6 col-lg-4 tg-reveal">
+            <article class="tg-card">
+              <div class="tg-icon-box">
+                <i class="bi bi-taxi-front-fill" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Cab Booking</h3>
+              <p class="text-secondary mb-0">
+                Convenient point-to-point cab booking designed to connect passengers with nearby available drivers for
+                prompt pickups and smooth drop-offs.
+              </p>
+            </article>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="col-md-6 col-lg-4 tg-reveal">
+            <article class="tg-card">
+              <div class="tg-icon-box">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Local Travel</h3>
+              <p class="text-secondary mb-0">
+                Flexible city rides and hourly local travel packages suited for daily office commutes, errands,
+                meetings, and intra-city exploration.
+              </p>
+            </article>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="col-md-6 col-lg-4 tg-reveal">
+            <article class="tg-card">
+              <div class="tg-icon-box">
+                <i class="bi bi-signpost-split-fill" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Outstation Trips</h3>
+              <p class="text-secondary mb-0">
+                Dependable intercity one-way and round-trip travel connecting cities, towns, and regional destinations
+                with comfortable vehicle options.
+              </p>
+            </article>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="col-md-6 col-lg-5 tg-reveal">
+            <article class="tg-card">
+              <div class="tg-icon-box tg-icon-box-dark">
+                <i class="bi bi-bus-front-fill" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Full-Vehicle Booking</h3>
+              <p class="text-secondary mb-0">
+                Dedicated full-vehicle bookings tailored for family trips, corporate outings, airport transfers, and
+                group travel requiring exclusive seating and luggage space.
+              </p>
+            </article>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="col-md-6 col-lg-5 tg-reveal">
+            <article class="tg-card">
+              <div class="tg-icon-box tg-icon-box-dark">
+                <i class="bi bi-diagram-3-fill" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Travel Partner Connectivity</h3>
+              <p class="text-secondary mb-0">
+                Digital onboarding and operational coordination for independent drivers, fleet owners, and local travel
+                agencies looking to collaborate across the TourGadi network.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. HOW IT WORKS ==================== -->
+    <section id="how-it-works" class="tg-section tg-section-surface">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 tg-reveal" style="max-width: 40rem;">
+          <span class="tg-eyebrow">
+            <i class="bi bi-sign-turn-right" aria-hidden="true"></i>
+            How It Works
+          </span>
+          <h2 class="tg-section-title">Four Simple Steps from Pickup to Destination</h2>
+          <p class="tg-section-lead mx-auto mb-0">
+            TourGadi keeps the travel workflow clear and predictable for every customer and partner.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3 tg-reveal">
+            <div class="tg-step-card">
+              <span class="tg-step-num">01</span>
+              <h3 class="h5 fw-bold mb-2">Choose Your Trip</h3>
+              <p class="text-secondary mb-0">
+                Select your pickup point, destination, and travel category—whether local travel, outstation, or full
+                vehicle.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 tg-reveal">
+            <div class="tg-step-card">
+              <span class="tg-step-num">02</span>
+              <h3 class="h5 fw-bold mb-2">Select Your Vehicle</h3>
+              <p class="text-secondary mb-0">
+                Browse suitable vehicle categories aligned with your passenger count, comfort preference, and route
+                distance.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 tg-reveal">
+            <div class="tg-step-card">
+              <span class="tg-step-num">03</span>
+              <h3 class="h5 fw-bold mb-2">Confirm Your Booking</h3>
+              <p class="text-secondary mb-0">
+                Review your trip summary and confirm your travel request to get connected with an assigned driver or
+                partner.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 tg-reveal">
+            <div class="tg-step-card">
+              <span class="tg-step-num">04</span>
+              <h3 class="h5 fw-bold mb-2">Enjoy Your Journey</h3>
+              <p class="text-secondary mb-0">
+                Meet your driver at the scheduled pickup point and experience a reliable, comfortable road journey.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. VISION & MISSION ==================== -->
+    <section id="vision-mission" class="tg-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 tg-reveal">
+          <div class="col-lg-8 text-center">
+            <span class="tg-eyebrow">
+              <i class="bi bi-bullseye" aria-hidden="true"></i>
+              Vision &amp; Mission
+            </span>
+            <h2 class="tg-section-title">Guided by Practicality and Trust</h2>
+            <p class="tg-section-lead mx-auto mb-0">
+              CAP NOW (OPC) PRIVATE LIMITED operates with focused, long-term objectives to make digital road travel
+              dependable for passengers and sustainable for partners.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6 tg-reveal">
+            <div class="tg-card-dark">
+              <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 48px; height: 48px; background-color: rgba(246, 181, 30, 0.16); color: #F6B51E;">
+                <i class="bi bi-eye-fill fs-4" aria-hidden="true"></i>
+              </div>
+              <h3 class="h3 fw-bold mb-3">Our Vision</h3>
+              <p class="mb-4">
+                To build an accessible, trusted digital travel network across urban and regional corridors where every
+                passenger can arrange road transport with clarity and peace of mind.
+              </p>
+              <ul class="list-unstyled mb-0 d-grid gap-2">
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-arrow-right-short text-warning fs-5"></i>
+                  <span>Dependable local and outstation mobility access</span>
+                </li>
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-arrow-right-short text-warning fs-5"></i>
+                  <span>Empowering regional vehicle owners and travel partners</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6 tg-reveal">
+            <div class="tg-card-light">
+              <div class="d-inline-flex align-items-center justify-content-center rounded-3 mb-4" style="width: 48px; height: 48px; background-color: var(--tg-accent-soft); color: var(--tg-ink);">
+                <i class="bi bi-compass-fill fs-4" aria-hidden="true"></i>
+              </div>
+              <h3 class="h3 fw-bold mb-3">Our Mission</h3>
+              <p class="text-secondary mb-4">
+                To simplify cab and full-vehicle trip coordination through TourGadi by uniting customers, drivers,
+                vehicle owners, and travel agencies on a transparent, easy-to-use technology platform.
+              </p>
+              <ul class="list-unstyled mb-0 d-grid gap-2 text-secondary">
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check2 text-dark fs-5"></i>
+                  <span>Streamlined trip planning with clear service categories</span>
+                </li>
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check2 text-dark fs-5"></i>
+                  <span>Consistent corporate governance and customer-first policies</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. CONTACT US ==================== -->
+    <section id="contact" class="tg-section tg-section-surface">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-5 tg-reveal">
+            <span class="tg-eyebrow">
+              <i class="bi bi-envelope" aria-hidden="true"></i>
+              Contact Us
+            </span>
+            <h2 class="tg-section-title">Connect With CAP NOW</h2>
+            <p class="tg-section-lead mb-4">
+              For corporate inquiries, travel partner connectivity, or general information regarding TourGadi, reach out
+              to our official corporate desk.
+            </p>
+            <p class="small text-secondary mb-0">
+              Note: Bracketed fields indicate placeholders reserved for verified corporate registration details prior to
+              production deployment.
+            </p>
+          </div>
+
+          <div class="col-lg-7 tg-reveal">
+            <div class="row g-3">
+              <div class="col-md-12">
+                <div class="tg-contact-card d-flex align-items-start gap-3">
+                  <div class="tg-icon-box mb-0 flex-shrink-0">
+                    <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Registered Office Address</h3>
+                    <p class="text-secondary mb-0">
+                      CAP NOW (OPC) PRIVATE LIMITED<br>
+                      <span class="tg-placeholder-chip">[Building / Street Address Placeholder, Locality, City, State – PIN Code, India]</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="tg-contact-card d-flex align-items-start gap-3">
+                  <div class="tg-icon-box mb-0 flex-shrink-0">
+                    <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Official Email</h3>
+                    <p class="text-secondary mb-1">Corporate &amp; Support Desk</p>
+                    <a href="mailto:contact@capnow.example" class="fw-semibold text-decoration-underline">
+                      <span class="tg-placeholder-chip">[contact@capnow.in]</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="tg-contact-card d-flex align-items-start gap-3">
+                  <div class="tg-icon-box mb-0 flex-shrink-0">
+                    <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Phone Number</h3>
+                    <p class="text-secondary mb-1">Business Hours (<span class="tg-placeholder-chip">[Mon–Sat, 9:30 AM – 6:30 PM]</span>)</p>
+                    <a href="tel:+910000000000" class="fw-semibold text-decoration-underline">
+                      <span class="tg-placeholder-chip">[+91-XXXXXXXXXX]</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 9. FOOTER ==================== -->
+  <footer class="tg-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-5">
+          <a href="#home" class="tg-brand mb-3">
+            <img src="assets/images/tourgadi-logo.jpg" alt="TourGadi Logo" width="72" height="72" class="tg-logo-footer">
+            <span>
+              TourGadi
+              <span class="tg-brand-sub text-warning mt-1">Ride · Explore · Travel More</span>
+            </span>
+          </a>
+          <p class="mb-2 fw-semibold text-white">CAP NOW (OPC) PRIVATE LIMITED</p>
+          <p class="small mb-0" style="max-width: 24rem;">
+            TourGadi is a digital travel platform connecting customers, drivers, vehicle owners, and travel partners for
+            simple, convenient, and reliable cab and trip experiences.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h5 class="h6 fw-bold mb-3">Navigation</h5>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#home" class="tg-footer-link">Home</a></li>
+            <li><a href="#about" class="tg-footer-link">About Us</a></li>
+            <li><a href="#tourgadi" class="tg-footer-link">TourGadi Platform</a></li>
+            <li><a href="#services" class="tg-footer-link">Our Services</a></li>
+            <li><a href="#how-it-works" class="tg-footer-link">How It Works</a></li>
+            <li><a href="#contact" class="tg-footer-link">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-4">
+          <h5 class="h6 fw-bold mb-3">Legal &amp; Policies</h5>
+          <ul class="list-unstyled mb-0">
+            <li><a href="privacy-policy.html" class="tg-footer-link">Privacy Policy</a></li>
+            <li><a href="terms-and-conditions.html" class="tg-footer-link">Terms and Conditions</a></li>
+            <li><a href="cancellation-refund.html" class="tg-footer-link">Cancellation and Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tg-footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+        <div>
+          &copy; <span data-current-year>2026</span> CAP NOW (OPC) PRIVATE LIMITED. All rights reserved.
+        </div>
+        <div>
+          Product Identity: <strong class="text-white">TourGadi</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Custom Scripts -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
