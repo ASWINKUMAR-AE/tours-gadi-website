@@ -1,10 +1,14 @@
 /**
- * CAB NOW (OPC) PRIVATE LIMITED — TourGadi Corporate Website Scripts
- * Vanilla JavaScript (no external framework dependencies)
+ * TourGadi — A Joint Product of CabNow & ZetHub
+ * Website Interaction Scripts (Vanilla JavaScript)
  */
 
 (function () {
   'use strict';
+
+  if (window.JointProductBranding && typeof window.JointProductBranding.mountAll === 'function') {
+    window.JointProductBranding.mountAll();
+  }
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -76,7 +80,7 @@
     });
   }
 
-  /* ---------- 2. Hero Rotating Headline Phrases (21st.dev inspired) ---------- */
+  /* ---------- 2. Hero Rotating Headline Phrases (Smooth Height + Crossfade) ---------- */
   const phraseContainer = document.getElementById('heroPhrase');
   if (phraseContainer) {
     const phrases = [
@@ -85,20 +89,147 @@
       'made simple.'
     ];
     let phraseIndex = 0;
+    let rotationTimer = null;
+    let cleanupTimer = null;
+    let resizeRaf = null;
+    const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-    if (!prefersReducedMotion) {
-      setInterval(function () {
-        const wordSpan = phraseContainer.querySelector('.tg-phrase-word');
-        if (!wordSpan) return;
-        wordSpan.classList.add('is-out');
+    // Hidden sizer measures exact wrapped height at the active column width
+    const sizer = document.createElement('span');
+    sizer.className = 'tg-phrase-sizer';
+    sizer.setAttribute('aria-hidden', 'true');
+    sizer.textContent = phrases[0];
+    phraseContainer.appendChild(sizer);
 
-        setTimeout(function () {
-          phraseIndex = (phraseIndex + 1) % phrases.length;
-          wordSpan.textContent = phrases[phraseIndex];
-          wordSpan.classList.remove('is-out');
-        }, 420);
-      }, 3200);
+    function measurePhraseHeight(text) {
+      sizer.textContent = text;
+      const rect = sizer.getBoundingClientRect();
+      return Math.ceil(rect.height || sizer.scrollHeight || 0);
     }
+
+    function syncCurrentHeight(immediate) {
+      const h = measurePhraseHeight(phrases[phraseIndex]);
+      if (h <= 0) return;
+      if (immediate) {
+        const prevTransition = phraseContainer.style.transition;
+        phraseContainer.style.transition = 'none';
+        phraseContainer.style.height = h + 'px';
+        void phraseContainer.offsetHeight;
+        phraseContainer.style.transition = prevTransition;
+      } else {
+        phraseContainer.style.height = h + 'px';
+      }
+    }
+
+    function rotatePhrase() {
+      const currentLayer = phraseContainer.querySelector('.tg-phrase-layer:not(.is-outgoing)');
+      phraseIndex = (phraseIndex + 1) % phrases.length;
+      const nextText = phrases[phraseIndex];
+      const nextHeight = measurePhraseHeight(nextText);
+      const reduced = motionQuery.matches;
+
+      if (reduced) {
+        if (currentLayer) {
+          currentLayer.style.opacity = '0';
+          setTimeout(function () {
+            currentLayer.textContent = nextText;
+            syncCurrentHeight(true);
+            currentLayer.style.opacity = '1';
+          }, 120);
+        }
+        return;
+      }
+
+      if (cleanupTimer) {
+        clearTimeout(cleanupTimer);
+        cleanupTimer = null;
+      }
+      phraseContainer.querySelectorAll('.tg-phrase-layer.is-outgoing').forEach(function (el) {
+        el.remove();
+      });
+
+      const incoming = document.createElement('span');
+      incoming.className = 'tg-phrase-layer is-incoming';
+      incoming.textContent = nextText;
+
+      if (currentLayer) {
+        currentLayer.setAttribute('aria-hidden', 'true');
+        currentLayer.classList.remove('is-incoming', 'is-active');
+        currentLayer.classList.add('is-outgoing');
+      }
+
+      phraseContainer.appendChild(incoming);
+      if (nextHeight > 0) {
+        phraseContainer.style.height = nextHeight + 'px';
+      }
+
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          incoming.classList.add('is-active');
+        });
+      });
+
+      cleanupTimer = setTimeout(function () {
+        if (currentLayer && currentLayer.parentNode === phraseContainer) {
+          currentLayer.remove();
+        }
+        cleanupTimer = null;
+      }, 280);
+    }
+
+    function startRotation() {
+      if (rotationTimer || document.hidden) return;
+      rotationTimer = setInterval(rotatePhrase, 3200);
+    }
+
+    function stopRotation() {
+      if (rotationTimer) {
+        clearInterval(rotationTimer);
+        rotationTimer = null;
+      }
+    }
+
+    function handleVisibilityChange() {
+      if (document.hidden) {
+        stopRotation();
+      } else {
+        syncCurrentHeight(true);
+        startRotation();
+      }
+    }
+
+    function handleResize() {
+      if (resizeRaf) cancelAnimationFrame(resizeRaf);
+      resizeRaf = requestAnimationFrame(function () {
+        syncCurrentHeight(true);
+        resizeRaf = null;
+      });
+    }
+
+    // Initialize height immediately, then re-measure after fonts & resize
+    syncCurrentHeight(true);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () {
+        syncCurrentHeight(true);
+      });
+    }
+
+    if ('ResizeObserver' in window) {
+      const phraseResizeObserver = new ResizeObserver(handleResize);
+      phraseResizeObserver.observe(phraseContainer);
+    }
+
+    window.addEventListener('resize', handleResize, { passive: true });
+    document.addEventListener('visibilitychange', handleVisibilityChange);
+    window.addEventListener('pagehide', function () {
+      stopRotation();
+      if (cleanupTimer) {
+        clearTimeout(cleanupTimer);
+        cleanupTimer = null;
+      }
+    });
+
+    startRotation();
   }
 
   /* ---------- 3. Hero Interactive Phone Preview Switcher (Informational Only) ---------- */
@@ -182,7 +313,7 @@
       points: [
         'Better fleet utilization across sedans, SUVs, and group vehicles',
         'Organized trip allocation across local and outstation demand',
-        'Structured partner onboarding under CAB NOW standards'
+        'Structured partner onboarding under TourGadi quality standards'
       ]
     },
     partners: {

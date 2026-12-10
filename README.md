@@ -1,21 +1,13 @@
-# TourGadi — Corporate Website
+# TourGadi — A Joint Product of CabNow & ZetHub
 
-Official static corporate website for **CAB NOW (OPC) PRIVATE LIMITED**, showcasing its digital travel platform, **TourGadi**.
+Official static corporate website for **TourGadi**, jointly presented by **CabNow** (`CAB NOW (OPC) PRIVATE LIMITED`) and **ZetHub** (`ZET HUB TECHNOLOGIES PRIVATE LIMITED`).
 
 ## Technology Stack
 
-- HTML5
-- CSS3
-- Bootstrap 5 (CDN)
-- Bootstrap Icons (CDN)
-- Vanilla JavaScript
+- HTML5 & CSS3 (zero build step, directly deployable on static hosting)
+- Bootstrap 5.3 (CDN) & Bootstrap Icons (CDN)
+- Vanilla JavaScript (`assets/js/joint-product-branding.js`, `assets/js/script.js`)
 
-## Project Structure
+## Documentation
 
-- `index.html` — Main single-page corporate website
-- `privacy-policy.html` — Privacy Policy
-- `terms-and-conditions.html` — Terms and Conditions
-- `cancellation-refund.html` — Cancellation and Refund Policy
-- `assets/css/style.css` — Custom stylesheet
-- `assets/js/script.js` — Vanilla JavaScript interactions
-- `assets/images/` — Brand logos and travel illustrations
+See [DOCUMENTATION.md](DOCUMENTATION.md) for the complete description of the **TourGadi Website**, **TourGadi Application**, co-branding architecture (`JointProductBranding`), animation sequence, and asset structure.
