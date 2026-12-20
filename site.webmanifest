@@ -1,7 +1,7 @@
 {
-  "name": "TourGadi — A Joint Product of CabNow & ZetHub",
+  "name": "TourGadi — A Product of CabNow",
   "short_name": "TourGadi",
-  "description": "TourGadi is a joint product of CabNow and ZetHub, delivering a seamless, reliable and convenient travel experience.",
+  "description": "TourGadi is a product of CabNow, delivering a seamless, reliable and convenient travel experience.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F4F0E8",

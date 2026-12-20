@@ -70,7 +70,7 @@ Prior to the SEO implementation, inspecting all files in the repository revealed
 - **`index.html` (`@graph`):**
   - `WebSite` (`https://tourgadi.in/#website`, `inLanguage: en-IN`, no `SearchAction` because no site search exists).
   - `Organization` entities: `TourGadi` (`#tourgadi`), `CabNow` / `CAB NOW (OPC) PRIVATE LIMITED` (`#cabnow`), `ZetHub` / `ZET HUB TECHNOLOGIES PRIVATE LIMITED` (`#zethub`).
-  - `LocalBusiness` (`#localbusiness`) using verified Madurai NAP (`C/O CRISTY DAS, JEEVA STREET, NAGAR PALANGANATHAM, Palanganatham, Madurai South, Madurai - 625003, Tamil Nadu`, `+91-93455-14946`, `wave.transport.cab@gmail.com`).
+  - `LocalBusiness` (`#localbusiness`) using verified Madurai NAP (`C/O CRISTY DAS, JEEVA STREET, NAGAR PALANGANATHAM, Palanganatham, Madurai South, Madurai - 625003, Tamil Nadu`, `+91-63744-18257`, `wave.transport.cab@gmail.com`).
   - `WebPage` (`#webpage`).
   - `ItemList` of 5 `Service` items (`Cab Booking`, `Local Travel`, `Outstation Trips`, `Full-Vehicle Booking`, `Travel Partner Connectivity`).
   - `FAQPage` (`#faq`) matching the 6 visible FAQ cards word-for-word.
@@ -119,5 +119,5 @@ Prior to the SEO implementation, inspecting all files in the repository revealed
    - Serve `404.html` with a true HTTP `404` status code.
 2. **Google Search Console:** Verify `tourgadi.in` via DNS TXT record, submit `https://tourgadi.in/sitemap.xml`, and run URL Inspection on `/`, `/privacy-policy.html`, `/terms-and-conditions.html`, and `/cancellation-refund.html`.
 3. **Bing Webmaster Tools:** Import from Google Search Console or verify domain and submit `sitemap.xml`.
-4. **Google Business Profile:** Claim/verify the Madurai office listing using exact NAP (`CAB NOW (OPC) PRIVATE LIMITED` / `TourGadi`, Palanganatham, Madurai `625003`, `+91 93455 14946`), select accurate categories (e.g., *Taxi Service* / *Transportation Service*), link `https://tourgadi.in/`, add real vehicle/office photos, and collect genuine customer reviews.
+4. **Google Business Profile:** Claim/verify the Madurai office listing using exact NAP (`CAB NOW (OPC) PRIVATE LIMITED` / `TourGadi`, Palanganatham, Madurai `625003`, `+91 63744 18257`), select accurate categories (e.g., *Taxi Service* / *Transportation Service*), link `https://tourgadi.in/`, add real vehicle/office photos, and collect genuine customer reviews.
 5. **Social & OG Verification:** Once deployed on HTTPS, test `https://tourgadi.in/` in Facebook Sharing Debugger and X Card Validator to confirm `og-tourgadi.png` renders cleanly, and run Lighthouse on the live URL to record real LCP, INP, CLS, and SEO scores.

@@ -1,6 +1,6 @@
-# TourGadi — A Joint Product of CabNow & ZetHub
+# TourGadi — A Product of CabNow
 
-Official static corporate website for **TourGadi**, jointly presented by **CabNow** (`CAB NOW (OPC) PRIVATE LIMITED`) and **ZetHub** (`ZET HUB TECHNOLOGIES PRIVATE LIMITED`).
+Official static corporate website for **TourGadi**, presented by **CabNow** (`CAB NOW (OPC) PRIVATE LIMITED`).
 
 ## Technology Stack
 
@@ -10,4 +10,4 @@ Official static corporate website for **TourGadi**, jointly presented by **CabNo
 
 ## Documentation
 
-See [DOCUMENTATION.md](DOCUMENTATION.md) for the complete description of the **TourGadi Website**, **TourGadi Application**, co-branding architecture (`JointProductBranding`), animation sequence, and asset structure.
+See [DOCUMENTATION.md](DOCUMENTATION.md) for the complete description of the **TourGadi Website**, **TourGadi Application**, branding architecture (`JointProductBranding`), animation sequence, and asset structure.

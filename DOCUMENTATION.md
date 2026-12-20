@@ -59,7 +59,7 @@ The TourGadi corporate website is a lightweight, zero-build static web applicati
 5. **Our Services (`#services`):** Five structured service cards covering all TourGadi mobility verticals.
 6. **How It Works (`#how-it-works`):** Four-step visual progression from trip selection to arrival.
 7. **Vision & Mission (`#vision-mission`):** Contrasting dark/light objective cards presenting shared long-term goals.
-8. **Contact Us (`#contact`):** Verified corporate contact details (`wave.transport.cab@gmail.com`, `+91 93455 14946`, Madurai, Tamil Nadu registered address) and `JointProductBranding` (`inline`).
+8. **Contact Us (`#contact`):** Verified corporate contact details (`wave.transport.cab@gmail.com`, `+91 63744 18257`, Madurai, Tamil Nadu registered address) and `JointProductBranding` (`inline`).
 9. **Footer:** Features the `JointProductBranding` (`footer`) lockup (`TourGadi — A Joint Product of CabNow × ZetHub`), quick navigation links, and legal policy links.
 
 ---

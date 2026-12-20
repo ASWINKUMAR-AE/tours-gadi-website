@@ -1,6 +1,6 @@
 /**
- * JointProductBranding — Reusable Co-Branding Component for TourGadi
- * TourGadi — A Joint Product of CabNow & ZetHub
+ * JointProductBranding — Reusable Brand Presentation Component for TourGadi
+ * TourGadi — A Product of CabNow
  * Variants: "hero" | "compact" | "footer" | "inline"
  */
 
@@ -19,12 +19,6 @@
       src: 'assets/brands/cabnow-logo-sm.jpg',
       alt: 'CabNow official company logo',
       fallback: 'CabNow'
-    },
-    zethub: {
-      name: 'ZetHub',
-      src: 'assets/brands/zethub-mark-sm.png',
-      alt: 'ZetHub official company logo',
-      fallback: 'ZetHub'
     }
   };
 
@@ -83,7 +77,7 @@
   function buildHero(container) {
     container.className = 'jpb-root jpb-hero';
     container.setAttribute('data-jpb-anim', 'true');
-    container.setAttribute('aria-label', 'TourGadi — A Joint Product of CabNow and ZetHub');
+    container.setAttribute('aria-label', 'TourGadi — A Product of CabNow');
 
     const glow = document.createElement('span');
     glow.className = 'jpb-ambient-glow';
@@ -124,26 +118,24 @@
 
     const jointLabel = document.createElement('div');
     jointLabel.className = 'jpb-joint-label jpb-el jpb-el--label';
-    jointLabel.textContent = 'A Joint Product Of';
+    jointLabel.textContent = 'A Product Of';
     container.appendChild(jointLabel);
 
     const row = document.createElement('div');
     row.className = 'jpb-partners-row';
     row.appendChild(createPartnerChip('cabnow', 'light', 'jpb-el--left'));
-    row.appendChild(createSeparator('jpb-el--sep'));
-    row.appendChild(createPartnerChip('zethub', 'dark', 'jpb-el--right'));
     container.appendChild(row);
 
     const closing = document.createElement('div');
     closing.className = 'jpb-closing jpb-el jpb-el--closing';
-    closing.textContent = 'Two brands. One travel experience.';
+    closing.textContent = 'One brand. Seamless travel experience.';
     container.appendChild(closing);
   }
 
   function buildCompact(container) {
     container.className = 'jpb-root jpb-compact';
-    container.title = 'TourGadi — A Joint Product of CabNow & ZetHub';
-    container.setAttribute('aria-label', 'A Joint Product of CabNow and ZetHub');
+    container.title = 'TourGadi — A Product of CabNow';
+    container.setAttribute('aria-label', 'A Product of CabNow');
 
     const pair = document.createElement('span');
     pair.className = 'jpb-compact-pair';
@@ -153,18 +145,6 @@
     cabName.textContent = 'CabNow';
     pair.appendChild(cabName);
 
-    const x = document.createElement('span');
-    x.className = 'jpb-compact-x';
-    x.setAttribute('aria-hidden', 'true');
-    x.textContent = '×';
-    pair.appendChild(x);
-
-    pair.appendChild(createLogoFrame('zethub', 'dark', 'jpb-compact-frame'));
-
-    const zetName = document.createElement('span');
-    zetName.textContent = 'ZetHub';
-    pair.appendChild(zetName);
-
     container.appendChild(pair);
   }
 
@@ -172,7 +152,7 @@
     const tone = container.getAttribute('data-jpb-tone') === 'panel' ? ' jpb-inline--panel' : '';
     container.className = 'jpb-root jpb-inline' + tone;
     container.setAttribute('data-jpb-anim', 'true');
-    container.setAttribute('aria-label', 'TourGadi — A Joint Product of CabNow and ZetHub');
+    container.setAttribute('aria-label', 'TourGadi — A Product of CabNow');
 
     const header = document.createElement('div');
     header.className = 'jpb-inline-header';
@@ -197,7 +177,7 @@
 
     const sub = document.createElement('span');
     sub.className = 'jpb-inline-sub jpb-el jpb-el--label';
-    sub.textContent = 'A Joint Product of CabNow & ZetHub';
+    sub.textContent = 'A Product of CabNow';
 
     header.appendChild(title);
     header.appendChild(sub);
@@ -206,26 +186,22 @@
     const row = document.createElement('div');
     row.className = 'jpb-partners-row justify-content-start';
     row.appendChild(createPartnerChip('cabnow', 'light', 'jpb-el--left'));
-    row.appendChild(createSeparator('jpb-el--sep'));
-    row.appendChild(createPartnerChip('zethub', 'dark', 'jpb-el--right'));
     container.appendChild(row);
   }
 
   function buildFooter(container) {
     container.className = 'jpb-root jpb-footer';
     container.setAttribute('data-jpb-anim', 'true');
-    container.setAttribute('aria-label', 'TourGadi — A Joint Product of CabNow and ZetHub');
+    container.setAttribute('aria-label', 'TourGadi — A Product of CabNow');
 
     const label = document.createElement('div');
     label.className = 'jpb-footer-label jpb-el jpb-el--label';
-    label.textContent = 'A Joint Product of';
+    label.textContent = 'A Product of';
     container.appendChild(label);
 
     const row = document.createElement('div');
     row.className = 'jpb-partners-row justify-content-start';
     row.appendChild(createPartnerChip('cabnow', 'light', 'jpb-el--left'));
-    row.appendChild(createSeparator('jpb-el--sep'));
-    row.appendChild(createPartnerChip('zethub', 'dark', 'jpb-el--right'));
     container.appendChild(row);
   }
 

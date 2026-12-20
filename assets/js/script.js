@@ -1,5 +1,5 @@
 /**
- * TourGadi — A Joint Product of CabNow & ZetHub
+ * TourGadi — A Product of CabNow
  * Website Interaction Scripts (Vanilla JavaScript)
  */
 
